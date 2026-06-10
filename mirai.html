@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Mirai (2025) Movie</title>
+   <style>
+        *{
+    margin:0%;
+    padding:0%;
+}
+body{
+    height:100%;
+    width:100%;
+    background-color: black;
+}
+.container {
+    height:100%;
+    width:100%;
+    background-color: black;
+}
+.half{
+    height:40%;
+    width:100%;
+}
+.header {
+    height:10%;
+    width:100%;
+    border:2px solid;
+    border-color: grey;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+
+}
+a{
+     text-decoration: none !important;
+}
+
+.header p{
+    color: white;
+    font-size:larger;
+    margin-left:150px;
+    padding:4px;
+}
+.header p:hover{
+    background-color: rgb(201, 197, 197);
+    color:black;
+    opacity: 0.8;
+}
+
+.header p1{
+    color: white;
+    font-size:larger;
+    margin-left:50px;
+    padding: 4px;
+}
+
+.header p1:hover{
+    background-color: rgb(191, 180, 180);
+    color:black;
+    opacity: 0.8;
+}
+
+.header p2{
+    color: white;
+    font-size:larger;
+    margin-left:50px;
+    padding:4px;
+}
+
+.header p2:hover{
+    background-color: rgb(191, 180, 180);
+    color:black;
+    opacity: 0.8;
+}
+.header p3{
+    color: white;
+    font-size:larger;
+    margin-left:50px;
+    padding:4px;
+}
+.header p3:hover{
+    background-color: rgb(191, 180, 180);
+    color:black;
+    opacity: 0.8;
+}
+.header img{
+    height:70px;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+
+.imgcollection {
+    height:30%;
+    width:100%;
+    border:1px solid;
+    border-color: white;
+    display: flex;
+    
+}
+
+.movie-slider {
+    height:40%;
+    width:100%;
+  display: flex;
+  overflow-x: auto;
+  background-color: #000;
+  padding: 10px;
+  
+}
+.movie-slider img {
+  width: 90px;
+  height: 150px;
+  object-fit: cover;
+  margin-right: 10px;
+  transition: transform 0.3s;
+  cursor: pointer;
+
+}
+.movie-slider img:hover {
+  transform: scale(1.05);
+}
+
+.categories {
+    height:30%;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    background-color: #111;
+    padding: 10px;
+    border: 2px;;
+    border-color: aliceblue;
+}
+
+.sechalf{
+    height:1000px;
+    width:100%;
+    background-color: black;
+}
+
+.nav{
+    height:60px;
+    width:100%;
+    background-color:rgb(22, 19, 19);
+    margin-top: 3px;
+    display: flex;
+    align-items: center;
+    
+}
+.nav button{
+    background-color: #ffc107 !important;
+    size:90px;
+    padding: 10px 0.80rem;
+    padding-top: -20px;
+    padding-bottom:20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 20px;
+    cursor: pointer;
+}
+.nav button:hover{
+    transform: scale(1.02);
+}
+
+.nav p{
+    color: white;
+    font-size:20px;
+    margin-left:20px;
+    font-family:roboto;
+}
+.nav p1{
+    color: white;
+    font-size:20px;
+    margin-left:20px;
+    font-family:roboto;
+}
+
+.nav p2{
+    color: white;
+    font-size:20px;
+    margin-left:20px;
+    font-family:roboto;
+}
+
+.nav p3{
+    color: white;
+    font-size:20px;
+    margin-left:20px;
+    font-family:roboto;
+}
+
+.nav p4{
+    color: white;
+    font-size:20px;
+    margin-left:30px;
+    font-family:roboto;
+}
+
+.nav p5{
+    color: white;
+    font-size:20px;
+    margin-left:20px;
+    font-family:roboto;
+}
+
+#genre {
+    font-size: medium;
+     color: white;
+    size:85px;
+    padding: 6px 6px;
+    border-radius: 5px;
+    text-decoration: none;
+    background: none;
+    border:none;
+    font-weight: 700;
+    margin-left: 20px;
+    box-sizing: border-box;
+    width:98px;
+    height:auto;
+}
+
+#genre option{
+    color:black;
+    background-color: rgb(67, 71, 65);
+    
+}
+
+#more {
+      font-size: medium;
+     color: white;
+    size:90px;
+    padding: 8px 8px;
+    border-radius: 5px;
+    text-decoration: none;
+    background: none;
+    border:none;
+    font-weight: 700;
+    margin-left: 20px;
+    box-sizing: border-box;
+    width:75px;
+    height:auto;
+}
+
+#more option{
+    color:black;
+    background-color: rgb(67, 71, 65);
+  
+}
+
+.search-box input{
+    font-size: 10px;
+    padding: 10px;
+    font-size: small;
+    padding-right:-20px;
+    margin-left: 20px;
+}
+.alert{
+    height:60px;
+    width:1200px;
+    margin-top: 12px;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    background: linear-gradient(360deg,#0000009c,#483e3e);
+    color: #ffffff;
+    margin-right: 10px;
+    margin-left: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size:larger;
+}   
+.alert p{
+    color:yellow;
+    margin-right: 2px;
+}
+
+.alert p0{
+    color:red;
+    margin-left: 4px;
+}
+.alert p1{
+    color:white;
+    margin-left: 4px;
+}
+.alert p2{
+    color:skyblue;
+    margin-left: 4px;
+}
+.alert p3{
+    color:white;
+    margin-left: 4px;
+}
+.alert p4{
+    color:skyblue;
+    margin-left: 4px;
+}
+.alert p5{
+    color:yellow;
+    margin-left: 4px;
+}
+
+.latest {
+    height:60px;
+    width:99%;
+    background-color:rgb(22, 19, 19);
+    margin-top: 3px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.latest h2{
+    margin-left: 30px;
+    color: white;
+    font-size: large;
+    font-style: normal;
+}
+
+.movie-layout {
+    display: flex; 
+    gap: 30px; 
+    justify-content: center; 
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding-bottom: 20px; 
+    margin-top: 20px;
+}
+
+
+.movie-poster {
+    height:350px;
+    width: 200px; 
+    position: relative; 
+    overflow: hidden;
+    border-radius: 4px;
+   
+}
+
+.movie-poster img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.movie-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 15px 10px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 40%, rgba(0, 0, 0, 0) 100%);
+    color: #f0f0f0;
+    text-align: left;
+    height: 100%; 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+
+}
+
+.title {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 5px 0;
+}
+
+.details {
+    font-size: 15px;
+    line-height: 1.3;
+    color: #ccc;
+    margin-bottom: 10px;
+    overflow: hidden;
+    text-shadow: 1px 1px 2px #000;
+}
+
+.link {
+    color: #4CAF50; 
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    align-self: flex-start; 
+}
+
+
+.movie-poster:hover {
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+}
+
+/* Bollywood page css */
+
+  #homebtn{
+    height:50px;
+    width:100%;
+    border-top: 0.5px solid;
+    border-bottom: 0.5px solid;
+    border-color:azure;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5px;
+    margin-bottom: 20px;
+  }
+ .home-btn {
+      display: inline-block;
+      margin: 10px auto;
+      background-color: #333;
+      color: white;
+      border: 1px solid #555;
+      padding: 8px 16px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .home-btn:hover {
+      background-color: #555;
+      border-color: #888;
+    }
+
+    /* Disclaimer Page CSS */
+
+.sechalf1{
+    height:1100px;
+    width:100%;
+    background-color: black;
+}
+#Disclaimer_Hdhub{
+    height:35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    
+}
+#Disclaimer_Hdhub h4{
+    font-family: open-sans;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+
+}
+
+#Greet_Hdhub {
+  height:35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+
+} 
+
+#Greet_Hdhub h6{
+    font-family: open-sans;
+    color: #ffcc00;
+    font-size: 20px;
+    font-weight: italic;
+
+} 
+
+#Message_Hdhub {
+height:60px;
+margin-top: 10px;
+margin-left: 9px;
+margin-right: 9px;
+display: flex;
+align-items: center;
+
+}
+
+#Message_Hdhub p{
+color:beige;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message1_Hdhub {
+height: 50px;
+margin-top: 10px;
+margin-left: 5px;
+margin-right: 6px;
+margin-top: 5px;
+
+}
+
+#Message1_Hdhub p1{
+color: #ffcc00;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message1_Hdhub p2{
+color: #ccc;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message2_Hdhub {
+height: 50px;
+margin-top: 10px;
+margin-left: 5px;
+margin-right: 6px;
+margin-top: 5px;
+
+}
+
+#Message2_Hdhub p1{
+color: #ffcc00;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message2_Hdhub p2{
+color: #ccc;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message3_Hdhub {
+height: 50px;
+margin-top: 10px;
+margin-left: 5px;
+margin-right: 6px;
+margin-top: 5px;
+
+}
+
+#Message3_Hdhub p1{
+color: #ffcc00;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message3_Hdhub p2{
+color: #ccc;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message4_Hdhub {
+height: 50px;
+margin-top: 10px;
+margin-left: 5px;
+margin-right: 6px;
+margin-top: 5px;
+
+}
+
+#Message4_Hdhub p1{
+color: #ffcc00;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message4_Hdhub p2{
+color: #ccc;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message5_Hdhub {
+height: 50px;
+margin-top: 10px;
+margin-left: 5px;
+margin-right: 6px;
+margin-top: 5px;
+
+}
+
+#Message5_Hdhub p1{
+color: #ffcc00;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message5_Hdhub p2{
+color: #ccc;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message6_Hdhub {
+height: 50px;
+margin-top: 10px;
+margin-left: 5px;
+margin-right: 6px;
+margin-top: 5px;
+
+}
+
+#Message6_Hdhub p1{
+color: #ffcc00;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message6_Hdhub p2{
+color: #ccc;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message7_Hdhub {
+height: 50px;
+margin-top: 10px;
+margin-left: 5px;
+margin-right: 6px;
+margin-top: 5px;
+
+}
+
+#Message7_Hdhub p1{
+color: #ffcc00;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#Message7_Hdhub p2{
+color: #ccc;
+font-family: 'open-sans';
+font-size: 17px;
+}
+
+#bigdisclaimer{
+    height:30px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#bigdisclaimer h4{
+    font-family: opensans;
+    color: #ff9900;
+    font-size: 25px;
+}
+
+#Message9_Hdhub{
+    height:20px;
+    margin-top: 20px;
+    margin-left: 5px;
+}
+
+#Message9_Hdhub p1{
+   margin-top: 10px;
+   color:#ffcc00;
+   font-size: 19px;
+}
+#Message9_Hdhub p2{
+   margin-top: 10px;
+   color:white;
+   font-size: 19px;
+}
+
+.latest,h2{
+    font-size: large;
+}
+
+.infobtn {
+    height:50px;
+    width:100%;
+    display:flex;
+    border-bottom: 1px solid;
+    border-color: #f0f0f0;
+}
+ .btn1,button11{
+    height:25px;
+    margin-top: 8px;
+    margin-left: 20px;
+    margin-top: 6px;
+    margin-left: 7px;
+    
+}
+.btn1,button11:hover{
+    border-color: #888;
+ }
+
+ .btn2,button11{
+    height:25px;
+    margin-top: 8px;
+    margin-left: 20px;
+    margin-top: 6px;
+    margin-left: 7px;
+    
+}
+.btn2,button11:hover{
+    border-color: #888;
+ }
+
+ .btn3,button11{
+    height:25px;
+    margin-top: 8px;
+    margin-left: 20px;
+    margin-top: 6px;
+    margin-left: 7px;
+    
+}
+.btn3,button11:hover{
+    border-color: #888;
+ }
+
+ .btn4,button11{
+    height:25px;
+    margin-top: 8px;
+    margin-left: 20px;
+    margin-top: 6px;
+    margin-left: 7px;
+    
+}
+.btn4,button11:hover{
+    border-color: #888;
+ }
+ .btn5,button11{
+    height:25px;
+    margin-top: 8px;
+    margin-left: 20px;
+    margin-top: 6px;
+    margin-left: 7px;
+    
+}
+.btn5,button11:hover{
+    border-color: #888;
+ }
+
+ .btn6,button11{
+    height:25px;
+    margin-top: 8px;
+    margin-left: 20px;
+    margin-top: 6px;
+    margin-left: 7px;
+    
+}
+.btn6,button11:hover{
+    border-color: #888;
+ }
+ .btn7,button11{
+    height:25px;
+    margin-top: 8px;
+    margin-left: 20px;
+    margin-top: 6px;
+    margin-left: 7px;
+    
+}
+.btn7,button11:hover{
+    border-color: #888;
+ }
+
+ .moviedetail-info {
+    height:50px;
+    width:100%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.movie-info p{
+    color: white;
+    font-size:20px;
+    margin-top: 8px;
+    margin-left: 200px;
+    margin-right: 200px;
+    font-style: italic;
+}
+
+.mirai-poster-img{
+    margin-top:20px ;
+    height:300px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.mirai-poster-img img{
+    height:300px;
+}
+.mirai-download-option{
+    margin-top:5px ;
+    height:100px;
+    width: 100%;
+    margin-left: 120px;
+}
+.mirai-download-option1{
+    margin-top: 10px;
+    height:100px;
+    width: 1000px;
+    border-top: 1px solid;
+    border-bottom: 1px solid;
+    border-color:#ddd8d0;
+}
+.mirai-title1,h3{
+    margin-top: 8px;
+    font-size: 25px;
+    color: white;
+    margin-left: 230px;
+}
+.movie-download-text,h2{
+    color: red;
+    margin-top: 10px;
+    margin-left: 180px;
+    font-size: 27px;
+    font-family: Open Sans;
+    font-style: italic;
+}
+.download-option-choice1 {
+    height:50px;
+    width: 600px;
+    border-top: 0.5px solid;
+    border-bottom: 0.5px solid;
+    border-color: #f0f0f0;
+    margin-left: 300px;
+    margin-top: 10px;
+
+}
+.download-option-choice1 h3{
+    color:rgb(74, 74, 203);
+    margin-left: 200px;
+}
+
+
+   </style>
+</head>
+<body>
+    
+  <div class="container">
+        <div class="half">
+        <div class="header">
+            <img src="https://hdhub4u.cologne/wp-content/uploads/2021/05/hdhub4ulogo.png">
+
+           <a href="Disclaimer.html"> <p>Disclaimer</p></a>
+           <a href="#"> <p1>How To Download ?</p1></a>
+           <a href="#"> <p2>Join Our Group !</p2></a>
+           <a href="#"><p3>Movie Request Page</p3></a>
+        </div>
+        <div class="movie-slider">
+    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/1/14/Tenet_movie_poster.jpg/250px-Tenet_movie_poster.jpg" alt="Tenet">
+    <img src="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16201106_b_v8_aa.jpg" alt="Mirzapur">
+    <img src="https://resizing.flixster.com/lpJkDxnEFNQT1OWJjnmYfvpAHJ0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjI2NjgyOS53ZWJw" alt="Dark">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNbrJvkJ9t4MM7XiOCQG4r6eoHfvKMrNsPeg&s" alt="Family man">
+    <img src="https://cdn.marvel.com/content/1x/avengersinfinitywar_lob_crd_02_1.jpg" alt="Infinity war">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNvBul0wy3Xtnf5b3BjMOHlZigKGZUA8R4Q&s" alt="Scam 1992">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwQDLWXEG45QAa3T7z_n0GBE4jbjOiId-w-A&s" alt="Ratsasan">
+    <img src="https://images.filmibeat.com/ph-big/2025/07/coolie1752132400_1.jpeg" alt="Coolie">
+    <img src="https://upload.wikimedia.org/wikipedia/en/5/53/Master_2021_poster.jpg" alt="Master">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ439dwP59IXknWppfESWJfZMWj43NOjQONQ&s" alt="Saaho">
+    <img src="https://www.tallengestore.com/cdn/shop/products/7381744058548A_393fc709-d8bd-416d-9b71-823d7d492afa.jpg?v=1683929345" alt="Dangal">
+    <img src="https://www.tallengestore.com/cdn/shop/products/Fast_Furious_7_-_Paul_Walker_-_Vin_Diesel_-_Dwayne_Johnson_-_Hollywood_Action_Movie_Poster_84a1546c-cfd8-464d-9aca-9f4b6926b935.jpg?v=1582543232" alt="Fast & Furious">
+     </div>
+     </div>
+     
+     <div class="sechalf">
+        <div class="nav">
+            <button><b>4KHDHub</b></button>
+            
+            <a href="index.html"><p>HDHub4u<br>Home</p></a>
+            <a href="bollywood.html"><p1>Bollywood</p1></a>
+            <a href="hollywood.html"><p2>Hollywood</p2></a>
+            <a href="hindi_dubbed.html"><p3>Hindi Dubbed</p3></a>
+            <a href="south_hindi.html"><p4>South Hindi</p4></a>
+            <a href="#"><p5>Webseries</p5></a>
+            <select id="genre" >
+                <option value="genres">GENRES</option>
+                <option value="Action">Action</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Biography">Biography</option>
+                <option value="comedy">Comedy</option>
+                <option value="Crime">Crime</option>
+                <option value="Drama">Drama</option>
+                <option value="Documentry">Documentry</option>
+                <option value="Family">Family</option>
+                <option value="Fantasy">Fantasy</option>
+                <option value="History">History</option>
+                <option value="Horror">Horror</option>
+                <option value="Musical">Musical</option>
+                <option value="Mystry">Mystry</option>
+                <option value="Romance">Romance</option>
+                <option value="Scifi">Scifi</option>
+                <option value="Thriller">Thriller</option>
+                <option value="War">War</option>
+            </select>
+            <select  id="more" >
+                <option value="More">More</option>
+                <option value="300mb">300Mb Movies</option>
+                <option value="awards">Awards</option>
+                <option value="gujrati">Gujrati</option>
+                <option value="hdmovie">HD Movies</option>
+                <option value="hqdubs">HQ Dubs</option>
+                <option value="Punjabi">Punjabi</option>
+                <option value="wwe">WWE</option>
+            </select>
+           
+             <div class="search-box">
+                <input type="search" placeholder="Search Here...">
+            </div>
+        
+        </div>
+
+        <div class="alert">
+            <p>× </p> <p0> Avoid FAKE Copies of HDHub4u on Google,</p0> <p1> Always use </p1> <p2> HDHub4u.Tv </p2> <p3> With VPN to get Official Domain & Follow us on </p3> <p4> Discord </p4> <p5> For Latest Updates.</p5>
+        </div>
+
+        <div class="latest">
+            <h2> Mirai (2025) DS4K WEB-DL [Hindi (LiNE) & Telugu] 4K 1080p 720p & 480p Dual Audio [x264/10Bit-HEVC] | Full Movie
+        </h2>
+        </div>
+
+        <div class="infobtn">
+            <div class="btn1">
+                <button>South Hindi Dubbed</button>
+            </div>
+            <div class="btn2">
+                <button>Bollywood Movies</button>
+            </div>
+            <div class="btn3">
+                <button>Hollywood Movies</button>
+            </div>
+            <div class="btn4">
+                <button>Sci-fi Movies</button>
+            </div>
+            <div class="btn5">
+                <button>Comedy Movies</button>
+            </div>
+            <div class="btn6">
+                <button>Latest Trending Movies</button>
+            </div>
+            <div class="btn7">
+                <button11>Web Series</button11>
+            </div>
+        </div>
+
+        <div class="moviedetail-info">
+            <p>Download Mirai (2025) WEB-DL [Hindi (LiNE) & Telugu] 1080p 720p & 480p Dual Audio [x264/HEVC] | Full Movie,
+            Watch Mirai Full Movie in Hindi Dubbed Online Free on HDHub4u !</p>
+        </div>
+        
+        <div class="mirai-poster-img">
+            <img src="https://image.tmdb.org/t/p/w500/28mjgY8UHW96JtOmpgc9lZt5ZFq.jpg" alt="Mirai">
+        </div>
+        
+        <div class="mirai-download-option">
+
+            <div class="mirai-download-option1">
+                <div class="movie-title1">
+                <h3>Mirai (2025) Full Movie Dual-Audio [Hindi & Telugu] HD </h3>
+                </div>
+                <div class="movie-download-text">
+                <h2>:DOWNLOAD LINKS:</h2>
+                </div>
+                </div>
+        
+        </div>
+    
+        <div class="download-option-choice1">
+               <a href="#"> <h3>480p⚡[640MB]</h3></a>
+        </div>
+        <div class="download-option-choice1">
+               <a href="#"> <h3>720p⚡[1020MB]</h3></a>
+        </div>
+         <div class="download-option-choice1">
+              <a href="#">  <h3>1080⚡[4.2GB]</h3></a>
+        </div>
+         <div class="download-option-choice1">
+               <a href="#"> <h3>4K HD⚡[16.2GB]</h3></a>
+        </div>
+    
+        
+    </div>
+
+</div>
+</body>
+</html>
